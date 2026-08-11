@@ -1,0 +1,23 @@
+# AstrBot 插件元数据
+name: astrbot_plugin_broadcast
+display_name: QQ 广播助手
+short_desc: 定时群发 / 启动通知 / 指令广播
+desc: |
+  QQ 平台（NapCat / OneBot v11）广播助手插件，支持三大功能：
+
+  1. 定时群发：在配置的时间（24 时制）自动向白名单群聊发送预设内容，可开关；
+  2. 启动通知：机器人启动且 aiocqhttp 适配器连接成功后，自动向所有群聊发送预设通知，可开关；
+  3. 指令广播：通过 /广播 指令向白名单内的指定群聊或个人发送指定消息。
+
+  配置均在 WebUI 插件配置中完成，无需修改代码。
+version: 1.0.0
+author: 艾珀莉亚
+repo: https://github.com/FionaFaust/astrbot_plugin_broadcast
+astrbot_version: ">=4.16"
+support_platforms:
+  - aiocqhttp
+tags:
+  - broadcast
+  - qq
+  - notification
+  - timer

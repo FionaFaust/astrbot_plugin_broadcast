@@ -1,0 +1,38 @@
+{
+  "enable_scheduled": {
+    "description": "是否开启定时群发功能",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后将在下方设定时间向白名单群聊发送预设内容"
+  },
+  "scheduled_time": {
+    "description": "定时发送时间（24时制，格式 HH:MM）",
+    "type": "string",
+    "default": "08:00",
+    "hint": "例如 08:00 表示早上 8 点发送"
+  },
+  "scheduled_content": {
+    "description": "定时发送的内容",
+    "type": "text",
+    "default": "早安！新的一天开始啦~",
+    "hint": "定时群发时向白名单群聊发送的文本内容"
+  },
+  "scheduled_group_ids": {
+    "description": "定时群发目标群聊ID（白名单）",
+    "type": "list",
+    "default": [],
+    "hint": "添加允许接收定时消息的 QQ 群号（数字）"
+  },
+  "enable_startup": {
+    "description": "是否开启启动通知功能",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后机器人启动且 aiocqhttp 连接成功时，向所有群聊发送通知"
+  },
+  "startup_content": {
+    "description": "启动通知内容",
+    "type": "text",
+    "default": "🤖 机器人已启动，开始为大家服务！",
+    "hint": "机器人启动并连接成功后发送到所有群聊的内容"
+  }
+}
