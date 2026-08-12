@@ -1,6 +1,6 @@
 # AstrBot 插件元数据
 name: astrbot_plugin_broadcast
-display_name: QQ 广播助手
+display_name: 艾珀莉亚的QQ广播助手
 short_desc: 定时群发 / 启动通知 / 指令广播
 desc: |
   QQ 平台（NapCat / OneBot v11）广播助手插件，支持三大功能：
