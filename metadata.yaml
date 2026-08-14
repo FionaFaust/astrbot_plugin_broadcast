@@ -10,7 +10,7 @@ desc: |
   3. 指令广播：通过 /广播 指令向白名单内的指定群聊或个人发送指定消息。
 
   配置均在 WebUI 插件配置中完成，无需修改代码。
-version: 1.0.0
+version: 1.1.0
 author: 艾珀莉亚
 repo: https://github.com/FionaFaust/astrbot_plugin_broadcast
 astrbot_version: ">=4.16"
